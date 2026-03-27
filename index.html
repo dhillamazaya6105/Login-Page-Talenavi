@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Login | Talenavi</title>
+</head>
+
+<body>
+    <div class="container" id="container">
+        <div class="form-container sign-in">
+            <form id="loginForm">
+                <img src="Assets/img/logo talenavi.png" alt="Logo Talenavi" class="logo">
+                <h1 class="form-title">Selamat Datang Kembali!</h1>
+
+                <div class="input-wrapper">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter your email">
+                    <p class="error-msg hidden" id="emailError">Format email tidak valid.</p>
+                </div>
+
+                <div class="input-wrapper">
+                    <label for="password">Password</label>
+                    <div class="input-field-wrapper">
+                        <input type="password" id="password" placeholder="Enter your password">
+                        <i class="fa-regular fa-eye-slash" id="togglePassword"></i>
+                    </div>
+                    <p class="error-msg hidden" id="passwordError">Password minimal 6 karakter.</p>
+                </div>
+
+                <div class="forgot-wrapper">
+                    <a href="#">Lupa Password?</a>
+                </div>
+
+                <button type="submit" class="btn-signin">Sign In</button>
+
+                <p class="register-text">Belum punya akun? <a href="#">Daftar di sini</a></p>
+            </form>
+        </div>
+
+        <div class="toggle-container"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
